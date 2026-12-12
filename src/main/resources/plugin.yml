@@ -1,0 +1,19 @@
+name: IMDD
+version: 1.0.0
+main: net.imdd.paper.ImddPlugin
+api-version: "1.21"
+authors: [maced]
+description: Port do mod IMDD (relíquias) para Paper 1.21.11
+commands:
+  relics:
+    description: Abre o menu de relíquias ou entrega uma relíquia
+    usage: /relics [give <relíquia> [jogador]]
+    permission: imdd.admin
+  fanbase:
+    description: Entrega os itens da fanbase
+    usage: /fanbase
+    permission: imdd.admin
+permissions:
+  imdd.admin:
+    description: Acesso aos comandos do IMDD
+    default: op
